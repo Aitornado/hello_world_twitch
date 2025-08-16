@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello World Panel</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Hello World Panel!</h1>
+        <p>Welcome to the Hello World Twitch extension panel.</p>
+        <div class="confirmation-text">
+            <p>✅ Extension panel is loaded and working!</p>
+            <p id="userInfo">Connecting to Twitch...</p>
+        </div>
+    </div>
+
+    <script src="https://extension-files.twitch.tv/helper/v1/twitch-ext.min.js"></script>
+    <script>
+        window.Twitch.ext.onAuthorized(function(auth) {
+            console.log('Panel extension authorized');
+            document.getElementById('userInfo').innerText = `Connected! User ID: ${auth.userId || 'Anonymous'}`;
+        });
+
+        window.Twitch.ext.onContext(function(context) {
+            console.log('Context received:', context);
+        });
+    </script>
+</body>
+</html>

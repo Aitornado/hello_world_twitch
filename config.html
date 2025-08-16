@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello World Config</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Hello World Config!</h1>
+        <p>This is the configuration page for the Hello World Twitch extension.</p>
+        <button id="testButton" class="btn">Test Extension</button>
+        <div id="status" class="status"></div>
+    </div>
+
+    <script src="https://extension-files.twitch.tv/helper/v1/twitch-ext.min.js"></script>
+    <script>
+        window.Twitch.ext.onAuthorized(function(auth) {
+            console.log('Extension authorized');
+            document.getElementById('status').innerText = 'Extension authorized successfully!';
+        });
+
+        document.getElementById('testButton').addEventListener('click', function() {
+            document.getElementById('status').innerText = 'Test button clicked!';
+            console.log('Hello World Config test button clicked');
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+{
+  "manifest_version": 1,
+  "version": "1.0.0",
+  "name": "Hello World Extension",
+  "description": "A simple Hello World Twitch extension for testing",
+  "author": {
+    "name": "Your Name"
+  },
+  "support_email": "your-email@example.com",
+  "views": {
+    "panel": {
+      "viewer_url": "https://localhost:8080/index.html",
+      "height": 300,
+      "can_link_external_content": false
+    },
+    "config": {
+      "viewer_url": "https://localhost:8080/config.html",
+      "can_link_external_content": false
+    }
+  },
+  "capabilities": [
+    {
+      "permission": "channel_read"
+    }
+  ],
+  "installation_requirements": {
+    "follow_redirect": false,
+    "whitelist_config_urls": [],
+    "whitelist_panel_urls": []
+  }
+}

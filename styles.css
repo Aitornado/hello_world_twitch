@@ -1,0 +1,74 @@
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #0e0e10;
+    color: #efeff1;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 400px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+h1 {
+    color: #9146ff;
+    font-size: 24px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+p {
+    font-size: 14px;
+    margin-bottom: 15px;
+    color: #adadb8;
+}
+
+.btn {
+    background-color: #9146ff;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    margin: 10px 0;
+}
+
+.btn:hover {
+    background-color: #772ce8;
+}
+
+.btn:active {
+    background-color: #5c16c5;
+}
+
+.status {
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    min-height: 20px;
+}
+
+.confirmation-text {
+    background-color: #18181b;
+    border: 1px solid #2f2f35;
+    border-radius: 6px;
+    padding: 15px;
+    margin: 20px 0;
+}
+
+.confirmation-text p {
+    margin: 8px 0;
+    font-size: 13px;
+}
+
+#userInfo {
+    color: #00f5ff;
+    font-weight: bold;
+}
